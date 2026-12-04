@@ -3,6 +3,9 @@ title: Aspose.OMR 产品系列
 additionalTitle: Aspose API 参考
 description: Aspose.OMR 是一个用于识别 OMR 的 API，即光学标记识别含义，来自 OMRSheet 的光学标记，它是一张数字化的图像。
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
 weight: 10
 url: /zh/
 ---

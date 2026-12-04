@@ -3,6 +3,8 @@ title: Aspose.OMR Product Family
 additionalTitle: Aspose API References
 description: Aspose.OMR is an API to recognize OMR, the optical mark recognition meaning, optical marks from OMRSheet which is a digitized sheet of images.
 type: docs
+layout: family
+family: omr
 weight: 10
 url: /
 ---

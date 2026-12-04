@@ -3,6 +3,10 @@ title: Aspose.OMR उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 description: Aspose.OMR OMR को पहचानने के लिए एक API है, ऑप्टिकल मार्क रिकग्निशन का अर्थ है, OMRSheet से ऑप्टिकल मार्क जो छवियों का एक डिजीटल शीट है।
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /hi/
 ---

@@ -3,6 +3,10 @@ title: Famille de produits Aspose.OMR
 additionalTitle: Références API Aspose
 description: Aspose.OMR est une API permettant de reconnaître l'OMR, le sens de reconnaissance de marque optique, les marques optiques de OMRSheet qui est une feuille d'images numérisée.
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /fr/
 ---

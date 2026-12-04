@@ -3,6 +3,10 @@ title: Οικογένεια προϊόντων Aspose.OMR
 additionalTitle: Aspose API References
 description: Το Aspose.OMR είναι ένα API για την αναγνώριση του OMR, της έννοιας της οπτικής αναγνώρισης σημάτων, των οπτικών σημάτων από το OMRSsheet που είναι ένα ψηφιοποιημένο φύλλο εικόνων.
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /el/
 ---
