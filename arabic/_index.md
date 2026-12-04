@@ -3,6 +3,9 @@ title: عائلة المنتج Aspose.OMR
 additionalTitle: مراجع Aspose API
 description: Aspose.OMR هي واجهة برمجة تطبيقات للتعرف على العلامات البصرية من OMRSheet وهي عبارة عن ورقة رقمية من الصور.
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
 weight: 10
 url: /ar/
 ---

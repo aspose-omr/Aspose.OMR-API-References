@@ -3,6 +3,10 @@ title: Keluarga Produk Aspose.OMR
 additionalTitle: Aspose Referensi API
 description: Aspose.OMR adalah API untuk mengenali OMR, arti pengenalan tanda optik, tanda optik dari OMRSheet yang merupakan lembaran gambar digital.
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /id/
 ---

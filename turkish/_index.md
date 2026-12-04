@@ -3,6 +3,10 @@ title: Aspose.OMR Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: Aspose.OMR, dijitalleştirilmiş bir görüntü sayfası olan OMRSheet'ten optik işaret tanıma anlamı olan OMR'yi tanıyan bir API'dir.
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /tr/
 ---

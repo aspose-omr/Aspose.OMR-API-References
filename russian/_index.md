@@ -3,6 +3,10 @@ title: Семейство продуктов Aspose.OMR
 additionalTitle: Ссылки на API Aspose
 description: Aspose.OMR — это API для распознавания OMR, что означает распознавание оптических меток, оптических меток из OMRSheet, который представляет собой оцифрованный лист изображений.
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /ru/
 ---

@@ -3,6 +3,10 @@ title: Aspose.OMR 製品ファミリ
 additionalTitle: Aspose API リファレンス
 description: Aspose.OMR は、OMR (光学式マーク認識の意味) を認識するための API であり、デジタル化された画像シートである OMRSheet から光学式マークを認識します。
 type: docs
+layout: family
+family: omr
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.omr.api/presets", "net/aspose.omr.batchprocessings", "net/aspose.omr.batchprocessings/batchomrengine", "net/aspose.omr.batchprocessings/batchtemplateprocessor", "net/aspose.omr.exceptions"]
 weight: 10
 url: /ja/
 ---
